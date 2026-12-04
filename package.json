@@ -11,7 +11,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "vite": "^6.0.0"
+    "vite": "^8.4.0"
   },
   "devDependencies": {
     "jsdom": "^30.1.1",
