@@ -25,7 +25,7 @@ COPY assets ./assets
 RUN npm run build
 
 # ---- serve ------------------------------------------------------------------
-FROM nginx:stable-alpine@sha256:0985e772fb9f729e6fa0980da05fca5d9c468e870eed43071545afa9d2e27d94 AS serve
+FROM nginx:stable-alpine@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3 AS serve
 
 # Replaces the stock config so the security headers and the webmanifest MIME
 # type are part of the image rather than a mounted sidecar file.
